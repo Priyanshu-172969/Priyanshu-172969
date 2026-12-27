@@ -74,6 +74,6 @@ jobs:
             );
             await updateSvg(
               "assets/profile-stars.svg",
-              # use received stars across repositories owned by this account\n            makeBadge("Stars", totalStars, "#c9922e", "#e3b341"),
+              makeBadge("Stars", totalStars, "#c9922e", "#e3b341"),
               "Refresh profile stars badge"
             );
