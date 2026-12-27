@@ -26,11 +26,11 @@
     <img src="https://komarev.com/ghpvc/?username=Priyanshu-172969&label=Profile+Views&color=0e75b6&style=flat-square" />
     &nbsp;
     <a href="https://github.com/Priyanshu-172969?tab=followers">
-        <img src="https://img.shields.io/github/followers/Priyanshu-172969?label=Followers&style=flat-square&color=236ad3&labelColor=1155ba" />
+        <img src="https://img.shields.io/github/followers/Priyanshu-172969?label=Followers&style=flat-square&color=236ad3&labelColor=1155ba&cacheSeconds=3600" />
     </a>
     &nbsp;
     <a href="https://github.com/Priyanshu-172969?tab=repositories&sort=stargazers">
-        <img src="https://img.shields.io/github/stars/Priyanshu-172969?label=Stars&style=flat-square&color=e3b341&labelColor=c9922e" />
+        <img src="https://img.shields.io/github/stars/Priyanshu-172969?label=Stars&style=flat-square&color=e3b341&labelColor=c9922e&cacheSeconds=3600" />
     </a>
 </p>
 
